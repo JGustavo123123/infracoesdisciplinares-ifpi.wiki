@@ -81,3 +81,17 @@ O PRODUTO TEM COMO OBJETIVO SOLUCIONAR O PROBLEMA DO AVISO DE SUSPENSÕES PARA O
 
 <img width="566" height="652" alt="io" src="https://github.com/user-attachments/assets/25ab3c6f-b3fa-4962-9f79-fef6fd74f1dd" />
 
+# 7 Restrições
+
+
+***
+
+
+## 7.1 Restrições de Design
+
+* FALTA DE DINHEIRO
+* RECONHECIMENTO DO PROJETO POR PARTE DA INSTITUIÇÃO
+
+
+
+
