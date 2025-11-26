@@ -74,5 +74,6 @@ O PRODUTO TEM COMO OBJETIVO SOLUCIONAR O PROBLEMA DO AVISO DE SUSPENSÕES PARA O
 
 ## 6.1 Diagrama de Casos de Uso
 
-![alt](infracaodisciplinar.drawio)
+[infracaodisciplinar.drawio](https://github.com/user-attachments/files/23776994/infracaodisciplinar.drawio)
+
 #
