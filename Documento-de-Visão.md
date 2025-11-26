@@ -77,4 +77,7 @@ O PRODUTO TEM COMO OBJETIVO SOLUCIONAR O PROBLEMA DO AVISO DE SUSPENSÕES PARA O
 <img width="861" height="755" alt="infracaodisciplinar" src="https://github.com/user-attachments/assets/c3bec1df-a744-4831-928c-2f508ed3ae6a" />
 
 
-#
+## 6.2 Fluxos de Casos 
+
+<img width="566" height="652" alt="io" src="https://github.com/user-attachments/assets/25ab3c6f-b3fa-4962-9f79-fef6fd74f1dd" />
+de Uso
