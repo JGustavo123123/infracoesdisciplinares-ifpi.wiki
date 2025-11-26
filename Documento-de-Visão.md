@@ -80,4 +80,4 @@ O PRODUTO TEM COMO OBJETIVO SOLUCIONAR O PROBLEMA DO AVISO DE SUSPENSÕES PARA O
 ## 6.2 Fluxos de Casos 
 
 <img width="566" height="652" alt="io" src="https://github.com/user-attachments/assets/25ab3c6f-b3fa-4962-9f79-fef6fd74f1dd" />
-de Uso
+
