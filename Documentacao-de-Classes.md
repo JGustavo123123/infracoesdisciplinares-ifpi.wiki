@@ -9,6 +9,7 @@ O diagrama abaixo oferece uma representação visual do modelo.
  | --- | --- | --- |
  | Pessoa   |   Superclasse abstrata que representa qualquer pessoa que interage com o sistema. | Nome, email, telefone,cpf|
  | Aluno   |    Subclasse de Pessoa. Representa o estudante que cometeu a infração. 	|  matricula, turma |
+ |Advertencia| Subclasse abstrata.Representa a advertencia para o estudante. | codigo,descricao|
 
 
 
@@ -20,5 +21,6 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 |Pessoa|Nome 	|String(100) |Nome completo da pessoa.	| 	Obrigatório|
 ||email | String(100) 	|Email para login e notificações.| 	Obrigatório,Único|
 |Aluno|matricula 	|String(50)	| Matrícula única do aluno.	| 	Chave primária|
-| | | | | |
+|Advertencia| codigo | int(6) | Codigo unico da advertencia |Obrigatorio,deletado depois de um tempo
+| |descricao | string(200)|Descricao da advertencia que o estudante levou |Obrigatorio |
 				
