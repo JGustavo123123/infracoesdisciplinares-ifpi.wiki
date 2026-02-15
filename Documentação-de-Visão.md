@@ -74,7 +74,7 @@ O PRODUTO TEM COMO OBJETIVO SOLUCIONAR O PROBLEMA DO AVISO DE SUSPENSÕES PARA O
 
 ## 6.1 Diagrama de Casos de Uso
 
-[ALT_TEXT](https://drive.google.com/file/d/1_nCaTe8ZWjWqaymwtgLLabcpCbkF62At/preview?usp=drive_link)
+![ALT_TEXT](https://drive.google.com/file/d/1_nCaTe8ZWjWqaymwtgLLabcpCbkF62At/preview?usp=drive_link)
 
 
 ## 6.2 Fluxos de Casos 
