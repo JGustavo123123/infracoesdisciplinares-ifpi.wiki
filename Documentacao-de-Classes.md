@@ -32,8 +32,7 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 ||dataNasci| Date 	|Data de nascimento.Serve para ver se o aluno é de menor ou não| 	Obrigatório|
 ||matricula | String(100) 	|Identificador único para entrar no sistema| 	Chave Primaria|
 ||telefone | String(100) 	|Número de telefone para receber avisos| 	Obrigatório|
-|Aluno|matricula 	|String(50)	| Matrícula única do aluno.	| 	Chave primária|
-||situacaoMatricula | String(100) 	|O aluno está em atividade,afastado  ou expulso| 	Obrigatório|
+|Aluno|situacaoMatricula | String(100) 	|O aluno está em atividade,afastado  ou expulso| 	Obrigatório|
 ||situacaoDisciplinar | String(100) 	|representa o grau disciplinar podendo ser  com advertencia oral,suspensão ou cancelamento da matrícula| 	Obrigatorio|
 ||curso | String(100) 	|curso a qual está acossiado(ADS,Administração,Física,Informática,Alimentos,Matemática)|Obrigatorio|
 |Coordenador| curso | String(100) | Curso a qual ele está responsavel(ADS,Administração,Física,Informática,Alimentos,Matemática) |Obrigatorio|
