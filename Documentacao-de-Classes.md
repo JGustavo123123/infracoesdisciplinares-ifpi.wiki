@@ -32,30 +32,21 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 ||dataNasci| Date 	|Data de nascimento.Serve para ver se o aluno é de menor ou não| 	Obrigatório|
 ||matricula | String(100) 	|Identificador único para entrar no sistema| 	Chave Primaria|
 ||telefone | String(100) 	|Número de telefone para receber avisos| 	Obrigatório|
-
 |Aluno|matricula 	|String(50)	| Matrícula única do aluno.	| 	Chave primária|
 ||situacaoMatricula | String(100) 	|O aluno está em atividade,afastado  ou expulso| 	Obrigatório|
 ||situacaoDisciplinar | String(100) 	|representa o grau disciplinar podendo ser  com advertencia oral,suspensão ou cancelamento da matrícula| 	Obrigatorio|
 ||curso | String(100) 	|curso a qual está acossiado(ADS,Administração,Física,Informática,Alimentos,Matemática)|Obrigatorio|
-
-
 |Coordenador| curso | String(100) | Curso a qual ele está responsavel(ADS,Administração,Física,Informática,Alimentos,Matemática) |Obrigatorio|
-
-
 |Professor | | | | |
-
 |Infracao|idInfracao | int(10)|Identificador Unico da Infração |Chave Primária |
 ||dataInfracao | DateTime|Dia,mês e hora a qual foi relatada a infração  |Obrigatório |
 ||local | string(200)|Localidade aonde ocorreu a infração |Obrigatório |
 ||descricao | string(200)|Descricao  da Infração |Obrigatório |
 ||gravidade | string(200)| Gravidade da Infração(leve,medio,grave) |Obrigatório|
-
 |Defesa|idDefesa| int(10)|Identificador único da Defesa |Chave Primária |
 ||diaHora | DateTime| Dia ,mês e  hora que você mandou a defesa |Obrigatório|
 ||anexo | string(200)|PDFs,Links,fotos para provar seu ponto |Opcional |
 ||argumentação | string(200)|Texto para colocar para provar sua inocência |Obrigatório |
-
-
 |Bancajulgadora|idBanca | int(10)|Identificador Unico da banca  |Chave Primária |
 ||dataFormacao | DateTime|Dia e mês a qual foiu formada a banca |Obrigatório |
 ||decisaoFinal | string(200)|Decisão final que a banca toma após analisar suas defesar e acatar todso os fatos |Obrigatório |
