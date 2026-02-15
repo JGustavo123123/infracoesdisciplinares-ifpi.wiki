@@ -49,15 +49,12 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 ||descricao | string(200)|Descricao  da Infração |Obrigatório |
 ||gravidade | string(200)| Gravidade da Infração(leve,medio,grave) |Obrigatório|
 
-|Defesa|anoSemestre | string(200)|Ano e Semestre da turma |Obrigatório |
-||gravidade | string(200)| Gravidade da Infração(leve,medio,grave) |Obrigatório|
-|Turma|disciplina | string(200)|Disciplinas que a turma possui |Chave estrangeira |
-
-|Disciplina |nome| string(200)|Nome da disciplina |Chave Primária |
-
-|Infracao|descricao | string(200)|Descricao da advertencia que o estudante levou |Obrigatorio |
+|Defesa|idDefesa| string(200)|Identificador único da Defesa |Chave Primária |
+||diaHora | DateTime| Dia e hora que você mandou a defesa |Obrigatório|
+||anexo | string(200)|PDFs,Links,fotos para provar seu ponto |Opcional |
+||argumentação | string(200)|Texto para colocar para provar sua inocência |Obrigatório |
 
 
-|Defesa|descricao | string(200)|Descricao da advertencia que o estudante levou |Obrigatorio |
-
-|Bancajulgadora|descricao | string(200)|Descricao da advertencia que o estudante levou |Obrigatorio |
+|Bancajulgadora|idBanca | string(200)|Identificador Unico da banca  |Chave Primária |
+||dataFormacao | DateTime|Dia e mês a qual foiu formada a banca |Obrigatório |
+||decisaoFinal | string(200)|Decisão final que a banca toma após analisar suas defesar e acatar todso os fatos |Obrigatório |
