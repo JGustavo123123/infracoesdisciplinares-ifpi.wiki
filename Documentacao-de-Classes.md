@@ -8,7 +8,8 @@ O diagrama abaixo oferece uma representação visual do modelo.
  | Classe  |   Descrição |  Atributos Principais |
  | --- | --- | --- |
  | Pessoa   |   Superclasse abstrata que representa qualquer pessoa que interage com o sistema. | Nome, email, telefone,dataNasc,matricula|
- | Aluno   |    Subclasse de Pessoa. Representa o estudante que cometeu a infração. 	|  curso,situacaoMatricula,situacaoDisciplinar |
+ | Aluno   |    Subclasse de Pessoa. Representa o estudante que cometeu a infração. 	|  
+|Responsavel|Subclasse de Aluno. Representa o Aluno se o mesmo tiver menos de 18 anos||curso,situacaoMatricula,situacaoDisciplinar |
  | Coordenador|   Subclasse de Pessoa que representa qualquer quem acata a infração pelo professor. | curso|
  | Professor|   Subclasse de Pessoa. Representa quem vai denunciar a  infração.||
  | Turma|   Classe abstrata que representa o lugar aonde o professor leciona aula |idTurma,anoSemestre|
@@ -35,6 +36,7 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 |Aluno|situacaoMatricula | String(100) 	|O aluno está em atividade,afastado  ou expulso| 	Obrigatório|
 ||situacaoDisciplinar | String(100) 	|representa o grau disciplinar podendo ser  com advertencia oral,suspensão ou cancelamento da matrícula| 	Obrigatorio|
 ||curso | String(100) 	|curso a qual está acossiado(ADS,Administração,Física,Informática,Alimentos,Matemática)|Obrigatorio|
+|Responsável|||||
 |Coordenador| curso | String(100) | Curso a qual ele está responsavel(ADS,Administração,Física,Informática,Alimentos,Matemática) |Obrigatorio|
 |Professor | | | | |
 |Infracao|idInfracao | int(10)|Identificador Unico da Infração |Chave Primária |
