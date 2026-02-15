@@ -39,22 +39,23 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 ||curso | String(100) 	|curso a qual está acossiado(ADS,Administração,Física,Informática,Alimentos,Matemática)|Obrigatorio|
 
 
-|Coordenador| curso | int(6) | Curso a qual ele está responsavel(ADS,Administração,Física,Informática,Alimentos,Matemática) |Obrigatorio
+|Coordenador| curso | String(100) | Curso a qual ele está responsavel(ADS,Administração,Física,Informática,Alimentos,Matemática) |Obrigatorio|
 
 
 |Professor | | | | |
 
-|Infracao|idInfracao | string(200)|Identificador Unico da Infração |Chave Primária |
-||dataInfracao | DateTime|Data e hora a qual foi relatada a infração  |Obrigatório |
+|Infracao|idInfracao | int(10)|Identificador Unico da Infração |Chave Primária |
+||dataInfracao | DateTime|Dia,mês e hora a qual foi relatada a infração  |Obrigatório |
+||local | string(200)|Localidade aonde ocorreu a infração |Obrigatório |
 ||descricao | string(200)|Descricao  da Infração |Obrigatório |
 ||gravidade | string(200)| Gravidade da Infração(leve,medio,grave) |Obrigatório|
 
-|Defesa|idDefesa| string(200)|Identificador único da Defesa |Chave Primária |
-||diaHora | DateTime| Dia e hora que você mandou a defesa |Obrigatório|
+|Defesa|idDefesa| int(10)|Identificador único da Defesa |Chave Primária |
+||diaHora | DateTime| Dia ,mês e  hora que você mandou a defesa |Obrigatório|
 ||anexo | string(200)|PDFs,Links,fotos para provar seu ponto |Opcional |
 ||argumentação | string(200)|Texto para colocar para provar sua inocência |Obrigatório |
 
 
-|Bancajulgadora|idBanca | string(200)|Identificador Unico da banca  |Chave Primária |
+|Bancajulgadora|idBanca | int(10)|Identificador Unico da banca  |Chave Primária |
 ||dataFormacao | DateTime|Dia e mês a qual foiu formada a banca |Obrigatório |
 ||decisaoFinal | string(200)|Decisão final que a banca toma após analisar suas defesar e acatar todso os fatos |Obrigatório |
