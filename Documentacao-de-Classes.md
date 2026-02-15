@@ -61,4 +61,3 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 |Defesa|descricao | string(200)|Descricao da advertencia que o estudante levou |Obrigatorio |
 
 |Bancajulgadora|descricao | string(200)|Descricao da advertencia que o estudante levou |Obrigatorio |
-				
