@@ -74,7 +74,7 @@ O PRODUTO TEM COMO OBJETIVO SOLUCIONAR O PROBLEMA DO AVISO DE SUSPENSÕES PARA O
 
 ## 6.1 Diagrama de Casos de Uso
 
-<img width="861" height="755" alt="infracaodisciplinar" src="https://github.com/user-attachments/assets/c3bec1df-a744-4831-928c-2f508ed3ae6a" />
+[ALT_TEXT](https://drive.google.com/file/d/1_nCaTe8ZWjWqaymwtgLLabcpCbkF62At/preview?usp=drive_link)
 
 
 ## 6.2 Fluxos de Casos 
