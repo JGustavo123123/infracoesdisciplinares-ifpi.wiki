@@ -74,12 +74,12 @@ O PRODUTO TEM COMO OBJETIVO SOLUCIONAR O PROBLEMA DO AVISO DE SUSPENSÕES PARA O
 
 ## 6.1 Diagrama de Casos de Uso
 
-![ALT_TEXT](https://drive.google.com/file/d/1_nCaTe8ZWjWqaymwtgLLabcpCbkF62At/preview?usp=drive_link)
+<img width="1734" height="1116" alt="ProjetoInfracao drawio" src="https://github.com/user-attachments/assets/f59e9d2e-eacb-4eaa-945a-fac253e20c69" />
 
 
 ## 6.2 Fluxos de Casos 
 
-<img width="566" height="652" alt="io" src="https://github.com/user-attachments/assets/25ab3c6f-b3fa-4962-9f79-fef6fd74f1dd" />
+![DiagramaInfracao](https://github.com/user-attachments/assets/dc92da84-8fdf-40c0-a611-d0c8da12defd)
 
 # 7 Restrições
 
