@@ -79,7 +79,7 @@ O PRODUTO TEM COMO OBJETIVO SOLUCIONAR O PROBLEMA DO AVISO DE SUSPENSÕES PARA O
 
 ## 6.2 Fluxos de Casos 
 
-![DiagramaInfracao](https://github.com/user-attachments/assets/dc92da84-8fdf-40c0-a611-d0c8da12defd)
+![DiagramaInfracao](https://github.com/user-attachments/assets/4b009916-ab13-4469-908d-99007b6a2834)
 
 # 7 Restrições
 
